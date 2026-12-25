@@ -4,7 +4,7 @@ I'm a product designer, and I build what I design: creative tools, public inform
 
 **[See my work at kuldes.com →](https://www.kuldes.com)**
 
-[LinkedIn](https://www.linkedin.com/in/kuldeep-singh-9818721068/) · [Behance](https://www.behance.net/kuldeesingh)
+[LinkedIn](https://www.linkedin.com/in/kuldeep-singh-9818721068/)
 
 ## Selected projects
 
