@@ -31,8 +31,8 @@ I'm a product designer, and I build what I design: creative tools, public inform
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p><a href="https://github.com/Kuldeep-psd/nid-giga-archive"><img src="images/nid-giga-archive.webp" alt="A dark page with a grid of large, detailed maps"></a></p>
-<p><b><a href="https://github.com/Kuldeep-psd/nid-giga-archive">NID Giga Archive</a></b><br>Searchable, zoomable gigamaps by students at the National Institute of Design.</p>
+<p><a href="https://github.com/Kuldeep-psd/spotify-poster-generator"><img src="images/spotify-poster-generator.webp" alt="A song chosen on the left and its finished poster on the right"></a></p>
+<p><b><a href="https://github.com/Kuldeep-psd/spotify-poster-generator">Spotify Poster Generator</a></b><br>Turns a song into a poster drawn from its tempo, energy and mood.</p>
 </td>
 <td width="50%" valign="top">
 <p><a href="https://github.com/Kuldeep-psd/Garden-Lumiere"><img src="images/garden-lumiere.webp" alt="Colourful flowers glowing in a dark garden"></a></p>
@@ -43,6 +43,5 @@ I'm a product designer, and I build what I design: creative tools, public inform
 
 ## More to explore
 
-- **[Spotify Poster Generator](https://github.com/Kuldeep-psd/spotify-poster-generator):** turns a song into a poster drawn from its tempo, energy and mood
 - **[Rise of Hiphop](https://github.com/Kuldeep-psd/rise-of-hiphop):** how hip-hop travelled from the Bronx to South Asia, in eight record-shaped charts
 - **[Women and Systematic Erasure](https://github.com/Kuldeep-psd/women-and-systematic-erasure):** a scrolling essay on the women history left out
